@@ -9,3 +9,6 @@ v0.6.2: GAIN 0.5–10.0, step 0.5.
 
 
 v0.6.4: Compact landscape status row separated from canvas; cache revision updated. Audio and drawing code unchanged. Device testing required.
+
+
+v0.6.5 AUDIO COEXISTENCE: Experimental MIC: MIX (play-and-record where supported), MIC: NORMAL fallback. Stop microphone before switching. iOS may still interrupt Spotify; no guaranteed mixing. Resume on foreground or user interaction. Device testing required.
