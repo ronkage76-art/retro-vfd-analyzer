@@ -6,3 +6,6 @@ Upload all files to repository root. Versioned assets and network-first service 
 v0.6.2: GAIN 0.5–10.0, step 0.5.
 
  v0.6.3: RetroSound and RETROWAVE branding. Legacy logo asset replaced at its original path for overwrite deployments. Existing product-inspired visual layouts remain.
+
+
+v0.6.4: Compact landscape status row separated from canvas; cache revision updated. Audio and drawing code unchanged. Device testing required.
